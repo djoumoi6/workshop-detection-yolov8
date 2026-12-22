@@ -183,47 +183,6 @@ Le notebook comprend également :
 
 **Aucune valeur de performance n'est annoncée à l'avance.** Les résultats dépendent du jeu de données, de la qualité des annotations, du matériel et du déroulement réel de l'entraînement. Les valeurs doivent être relevées après l'exécution du notebook.
 
----
-
-##  Structure du dépôt
-
-Exemple d'organisation du dépôt GitHub :
-
-```text
-detection-mauvaises-herbes-coton/
-├── README.md
-├── TP_Detection_Mauvaises_Herbes_Coton_YOLOv8.ipynb
-└── requirements.txt
-```
-
-Le jeu de données n'est pas inclus dans le dépôt : il est chargé depuis Google Drive pendant l'exécution.
-
----
-
-##  requirements.txt
-
-Pour une exécution locale, les dépendances principales peuvent être installées avec :
-
-```bash
-pip install -r requirements.txt
-```
-
-Contenu proposé :
-
-```text
-ultralytics
-torch
-torchvision
-opencv-python
-matplotlib
-pandas
-PyYAML
-```
-
-Dans Google Colab, les bibliothèques sont installées directement depuis la première cellule du notebook.
-
----
-
 ## Pistes d'amélioration
 
 - Augmenter le nombre d'epochs et comparer les courbes d'apprentissage.
