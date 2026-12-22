@@ -1,10 +1,10 @@
-# 🌱 Détection des mauvaises herbes dans une culture de coton avec YOLOv8
+# Détection des mauvaises herbes dans une culture de coton avec YOLOv8
 
 > **Notebook pédagogique** consacré à la détection automatique des mauvaises herbes (`weed`) et des plants de coton (`cotton`) dans des images agricoles, à l'aide du modèle YOLOv8.
 
 ---
 
-## 🎯 Contexte du projet
+## Contexte du projet
 
 La présence de mauvaises herbes dans une parcelle de coton peut concurrencer les plants cultivés pour l'eau, la lumière et les éléments nutritifs. Leur repérage est donc important pour le suivi des cultures et la gestion des interventions agricoles.
 
@@ -13,12 +13,12 @@ L'observation manuelle de grandes surfaces peut être longue. Ce TP propose d'é
 Contrairement à une classification qui attribue une seule classe à une image, la détection fournit, pour chaque objet repéré, une **classe**, une **boîte englobante** (*bounding box*) et un **score de confiance**.
 
 Les deux classes utilisées sont :
-- 🌿 `weed` — mauvaise herbe ;
-- 🌱 `cotton` — plant de coton.
+-  `weed` — mauvaise herbe ;
+-  `cotton` — plant de coton.
 
 ---
 
-## 🎓 Objectifs du TP
+## Objectifs du TP
 
 À l'issue de ce travail pratique, les étudiants seront capables de :
 
@@ -35,7 +35,7 @@ Les deux classes utilisées sont :
 
 ---
 
-## 📋 Contenu du notebook
+## Contenu du notebook
 
 | Étape | Contenu | Concepts abordés |
 |---|---|---|
@@ -56,7 +56,7 @@ Les deux classes utilisées sont :
 
 ---
 
-## 🔧 Prérequis
+##  Prérequis
 
 ### Connaissances
 - Notions de base en Python : variables, listes, boucles et fonctions.
@@ -85,7 +85,7 @@ Pour utiliser un GPU dans Colab : **Exécution → Modifier le type d'exécution
 
 ---
 
-## 📦 Jeu de données
+## Jeu de données
 
 Le notebook attend une archive nommée `cotton_dataset.zip`, placée dans Google Drive à l'emplacement :
 
@@ -121,7 +121,7 @@ Les coordonnées et dimensions sont normalisées entre 0 et 1 par rapport à l'i
 
 ---
 
-## 🚀 Instructions pour exécuter le notebook
+## Instructions pour exécuter le notebook
 
 ### Google Colab (recommandé)
 
@@ -166,7 +166,7 @@ La répartition est réalisée en regroupant les images qui partagent un même i
 
 ---
 
-## 📊 Évaluation du modèle
+## Évaluation du modèle
 
 Le modèle est évalué séparément sur les ensembles de validation et de test.
 
@@ -185,7 +185,7 @@ Le notebook comprend également :
 
 ---
 
-## 📁 Structure du dépôt
+##  Structure du dépôt
 
 Exemple d'organisation du dépôt GitHub :
 
@@ -200,7 +200,7 @@ Le jeu de données n'est pas inclus dans le dépôt : il est chargé depuis Goog
 
 ---
 
-## 📄 requirements.txt
+##  requirements.txt
 
 Pour une exécution locale, les dépendances principales peuvent être installées avec :
 
@@ -224,7 +224,7 @@ Dans Google Colab, les bibliothèques sont installées directement depuis la pre
 
 ---
 
-## 💡 Pistes d'amélioration
+## Pistes d'amélioration
 
 - Augmenter le nombre d'epochs et comparer les courbes d'apprentissage.
 - Tester une autre taille de modèle YOLOv8 si les ressources le permettent.
@@ -235,7 +235,7 @@ Dans Google Colab, les bibliothèques sont installées directement depuis la pre
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [Documentation officielle Ultralytics](https://docs.ultralytics.com/)
 - [Documentation YOLOv8](https://docs.ultralytics.com/models/yolov8/)
@@ -244,10 +244,10 @@ Dans Google Colab, les bibliothèques sont installées directement depuis la pre
 
 ---
 
-## 📝 Licence et utilisation
+## Licence et utilisation
 
 Ce notebook est conçu à des fins pédagogiques. Les droits, conditions d'utilisation et modalités de partage du jeu de données doivent être vérifiés auprès de sa source d'origine. Le dépôt du notebook ne signifie pas que le jeu de données est librement redistribuable.
 
 ---
 
-*TP de Deep Learning appliqué à l'agriculture — Détection des mauvaises herbes dans une culture de coton avec YOLOv8.*
+*TP de Télédétection II— Détection des mauvaises herbes dans une culture de coton avec YOLOv8.*
